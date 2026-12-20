@@ -1,11 +1,15 @@
-# Eorzean Bouncer
-**Plugin 0.12.1 beta · Relay 0.10.0 · Dalamud API 15**
+<img src="./images/icon.png" width="92" height="92" align="right" alt="Nightwatch crescent shield">
 
-Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
+# Nightwatch
+**Plugin 0.13.0 beta · Relay 0.10.0 · Dalamud API 15**
+
+Use `/nightwatch` or `/nw` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
+
+**Already using Eorzean Bouncer?** Update it in `/xlplugins` using the same feed. Nightwatch keeps your venue profiles and settings. The original `/bouncer` command still works for macros. All three commands toggle the tablet or restore it when minimized. If another plugin already owns a command, Nightwatch skips that command.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Version **0.12.1** adds a repeating visual alert to the mini tablet for unanswered security calls. The hosted service is ready. Self-hosted teams can keep using [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+The hosted service is ready. Self-hosted teams can keep using [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -55,7 +59,7 @@ Allow a few seconds for delivery. Each call expires after 90 seconds. Staff can 
 
 ## Create a team
 
-1. Enter the venue’s main hall. Open `/bouncer` and choose **Staff** or **Create or join a team**.
+1. Enter the venue’s main hall. Open `/nightwatch` and choose **Staff** or **Create or join a team**.
 2. Enter a venue name if the estate has no local profile. Choose **Create Venue** once. You become Venue Owner of this team. Creating a separate team at the same house grants no access to other teams, their records or FFXIV estate rights.
 3. Select **Invitation role** and click **Generate Join Code**. Use **Copy Join Code** to share the 16-character code privately with one person. Each code expires in 15 minutes or after one use. Repeat for each new staff member. Cancel outstanding codes if one leaks.
 4. Check each new member’s character and home world before relying on the membership. Anyone with an unused invite and the correct estate information could claim it. Character identity and estate location are client-reported. Consider inviting as Regular Staff first and assigning higher roles after checking.
@@ -70,7 +74,7 @@ The plugin saves the membership using Windows account protection when available.
 
 Entering the hall leaves you disconnected from the hosted team. If you’re visiting as a guest, you can leave the tablet closed.
 
-1. **Connect when you’re ready.** Open `/bouncer` and select **Staff → Reconnect**. Joining for the first time also connects you. Your teammates can now see you as on duty.
+1. **Connect when you’re ready.** Open `/nightwatch` and select **Staff → Reconnect**. Joining for the first time also connects you. Your teammates can now see you as on duty.
 2. **Start your log.** Select **Overview → Start shift log** to record your start time. The **On duty** badge alone doesn’t mean a shift log has started. Look for **Shift started at** to confirm.
 3. **Finish before leaving.** Select **Overview → Go off duty** and wait for the tablet to show **Off duty**. This records an end time if you started a log and disconnects you from the team. Your presence can take about 18 seconds to clear on other tablets.
 
@@ -78,7 +82,7 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 ## Hosting and privacy
 
-Hosted mode uses the Eorzean Bouncer service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
+Hosted mode uses the Nightwatch service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
 Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.10.0.zip) includes its own setup guide.
 
@@ -126,7 +130,7 @@ Drag the shield or app name to move the tablet. Resize it with the lower-right g
 
 ![Mini tablet showing an unread chat notification and an active security request](./EorzeanBouncer-Mini-Preview.png)
 
-Select **−** next to the close button. Drag the mini tablet to move it, then click it or type `/bouncer` to restore your previous page, size and position. Finish or cancel any active staff action before minimizing.
+Select **−** next to the close button. Drag the mini tablet to move it, then click it or type `/nightwatch` to restore your previous page, size and position. Finish or cancel any active staff action before minimizing.
 
 The mini tablet shows local time, venue, duty status and notifications. Security calls take priority. Chat text and incident details stay hidden. Minimizing keeps your shift active and leaves unread messages unread.
 
@@ -138,7 +142,7 @@ When you receive a security page, the mini tablet pulses red and shakes in short
 
 ## Before your first shift
 
-**Before testing a bar, enable Preview only in /bouncer → Settings.** With preview off, confirming in the plugin can complete the game’s registration without a second prompt. FFXIV ejects the patron and bars every character on their account for **10 days**. Only the main rightsholder can lift the bar early.
+**Before testing a bar, enable Preview only in /nightwatch → Settings.** With preview off, confirming in the plugin can complete the game’s registration without a second prompt. FFXIV ejects the patron and bars every character on their account for **10 days**. Only the main rightsholder can lift the bar early.
 
 - **Send warning tell** submits the displayed warning immediately, even in preview mode. Check game chat for delivery errors. **Copy tell instead** keeps the manual option.
 - **Bar from property** and **Review & bar** require staff confirmation. The plugin checks the patron, venue, role, protection and approval state before attempting the native menu. Verify that your character is a main or secondary rightsholder under **Social → Housing → Estate Settings → Estate Holder Rights**. A tablet role alone grants no in-game permissions. The complete automated bar remains unverified in FFXIV.
@@ -156,8 +160,8 @@ Two test teams in the same hall had separate records and security calls. The hos
 https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/repo.json
 ```
 
-4. Open `/xlplugins`, search for **Eorzean Bouncer** and select **Install**.
-5. Enter the main hall and run `/bouncer`. Choose **Staff** for a hosted team or **Venue** for a local profile.
+4. Open `/xlplugins`, search for **Nightwatch** and select **Install**.
+5. Enter the main hall and run `/nightwatch`. Choose **Staff** for a hosted team or **Venue** for a local profile.
 
 Keep the repository enabled for updates. A custom repository distributes executable code. Only install feeds you trust.
 
@@ -167,7 +171,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.12.1](./EorzeanBouncer-0.12.1.zip) | `381b2bf8b24f78e077eb9145277c155b23c5932b22ca858e226769a0d8fcabbf` |
+| [Plugin 0.13.0](./Nightwatch-0.13.0.zip) | `a17e03bbb0fe662fcd0ec713416575899a67373335021ef5aabd526d901765c1` |
 | [Optional self-hosted relay 0.10.0](./EorzeanBouncer-Relay-0.10.0.zip) | `50e10d768936caef5bd2d91b7b4f71a802566af33f3bcbd331b2de2cc8f34f9b` |
 
-[Previous 0.12.0 plugin](./EorzeanBouncer-0.12.0.zip). Back up your configuration and recovery key before rolling back.
+[Previous 0.12.1 plugin](./EorzeanBouncer-0.12.1.zip). Back up your configuration and recovery key before rolling back.

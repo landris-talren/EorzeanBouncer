@@ -1,10 +1,10 @@
 [
   {
-    "Author": "Eorzean Bouncer",
-    "Name": "Eorzean Bouncer",
+    "Author": "Landris Talren",
+    "Name": "Nightwatch",
     "InternalName": "EorzeanBouncer",
-    "AssemblyVersion": "0.12.1.0",
-    "Description": "Use /bouncer for venue security. Call Security posts your position in Shift Chat. Hosted teams share identity, estate, presence, messages, calls and live records with the service. A property bar blocks the account for 10 days.",
+    "AssemblyVersion": "0.13.0.0",
+    "Description": "Open Nightwatch with /nightwatch or /nw for venue security, watchlists and Shift Chat. Hosted teams share identity, estate, presence, messages, calls and live records with the service. A property bar blocks the account for 10 days.",
     "ApplicableVersion": "any",
     "Tags": [
       "housing",
@@ -19,13 +19,14 @@
     "LoadPriority": 0,
     "Punchline": "Venue security dashboard for authorized estate staff.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.12.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.12.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.12.1.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.13.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.13.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.13.0.zip",
     "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797798563,
-    "Changelog": "0.12.1 beta makes the mini tablet pulse red and shake in short bursts while a security call is unanswered. On my way stops the alert at the next team update unless another call needs a response. Calls still expire after 90 seconds. Relay 0.10.0 remains compatible. In-game testing is pending."
+    "LastUpdate": 1797799650,
+    "Changelog": "Eorzean Bouncer is now Nightwatch. Open, close or restore the tablet with /nightwatch or /nw. Existing /bouncer macros still work if the command is available. The update keeps your saved settings, venue profiles and original feed. Includes a new icon. Relay 0.10.0 remains compatible. In-game testing is pending.",
+    "IconUrl": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/images/icon.png"
   }
 ]
