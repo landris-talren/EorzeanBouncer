@@ -16,9 +16,19 @@ Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. All st
 
 ## Join or return
 
-Enter the same hall, open **Staff**, paste the code and choose **Join with Code**. You can join without saving a local venue first. On later visits choose **Reconnect**. If the initial reply was interrupted, use **Check last connection** before requesting a replacement invite. Leaving the hall ends your live session.
+Enter the same hall, open **Staff**, paste the code and choose **Join with Code**. You can join without saving a local venue first. If the initial reply was interrupted, use **Check last connection** before requesting a replacement invite.
 
 The plugin saves the membership using Windows account protection when available. If this fails it keeps access for the current session and displays a warning. Save your **private recovery key** in a password manager before changing computers or switching teams. Clear clipboard history after copying it. This key grants access as you. Only share the short join code. **Advanced options → Restore with copied recovery key** works for that same character and estate. There is no automatic owner recovery. Owners can revoke a lost staff membership and invite the character again.
+
+## Start and end a shift
+
+Entering the hall leaves you disconnected from the hosted team. If you’re visiting as a guest, you can leave the tablet closed.
+
+1. **Connect when you’re ready.** Open `/bouncer` and select **Staff → Reconnect**. Joining for the first time also connects you. Your teammates can now see you as on duty.
+2. **Start your log.** Select **Overview → Start shift log** to record your start time. The **On duty** badge alone doesn’t mean a shift log has started. Look for **Shift started at** to confirm.
+3. **Finish before leaving.** Select **Overview → Go off duty** and wait for the tablet to show **Off duty**. This records an end time if you started a log and disconnects you from the team. Your presence can take about 18 seconds to clear on other tablets.
+
+Closing the tablet keeps the live session running. Leaving the hall ends the connection and can leave a shift log without an end time.
 
 ## Hosting and privacy
 
