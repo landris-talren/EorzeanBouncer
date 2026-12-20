@@ -3,8 +3,8 @@
     "Author": "Eorzean Bouncer",
     "Name": "Eorzean Bouncer",
     "InternalName": "EorzeanBouncer",
-    "AssemblyVersion": "0.2.0.0",
-    "Description": "Open /bouncer to manage a venue roster, watches and staff reviews. Works offline. Optional live sync shares staff identity, presence and records with your chosen private relay. FFXIV controls all estate rights. Registering a native bar blocks access for 10 days. Beta awaiting live game testing.",
+    "AssemblyVersion": "0.3.0.0",
+    "Description": "Open /bouncer to manage patrons, send warning tells and review requests. A staff-confirmed bar can automatically complete a 10-day account-wide bar through the game menu. Optional live sync shares identity, presence and records with a private relay.",
     "ApplicableVersion": "any",
     "Tags": [
       "housing",
@@ -19,13 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Venue security dashboard for authorized estate staff.",
     "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.0.zip",
     "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
-    "Changelog": "Beta 0.2.0 adds estate checks, a new dashboard, staff review and optional live coordination. Test with a volunteer before using at an event.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.2.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.2.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.2.0.zip",
-    "LastUpdate": 1797779517
+    "LastUpdate": 1797784000,
+    "Changelog": "0.3.0 beta adds one-click warning tells and staff-confirmed native bar automation. Before testing a bar, enable Settings → Preview only. With preview off, confirming in the plugin may complete the account-wide 10-day bar without a second prompt. Preview does not suppress tells. Live game behavior remains unverified."
   }
 ]
