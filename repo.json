@@ -1,0 +1,31 @@
+[
+  {
+    "Author": "Eorzean Bouncer",
+    "Name": "Eorzean Bouncer",
+    "InternalName": "EorzeanBouncer",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "Open /bouncer to manage a venue roster, watches and staff reviews. Works offline. Optional live sync shares staff identity, presence and records with your chosen private relay. FFXIV controls all estate rights. Registering a native bar blocks access for 10 days. Beta awaiting live game testing.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "housing",
+      "roleplay",
+      "venue",
+      "security"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Venue security dashboard for authorized estate staff.",
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
+    "Changelog": "Beta 0.2.0 adds estate checks, a new dashboard, staff review and optional live coordination. Test with a volunteer before using at an event.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.2.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.2.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.2.0.zip",
+    "LastUpdate": 1797779517
+  }
+]
