@@ -1,18 +1,30 @@
 # Eorzean Bouncer
-**Version 0.5.0 beta · Dalamud API 15**
+**Version 0.6.0 beta · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. All staff using hosted teams need v0.5.0 or later. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.6.0** before assigning Regular Staff or using security calls. Older clients cannot ring for these calls. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+
+## Call security
+
+**Venue Owners** can select **Regular Staff** when generating a join code or change an existing member’s role under **Staff → Staff role**.
+
+**Regular Staff** can search active watches by name or home world and see strike counts. They can log their own shifts. They cannot change watches, read incident details, warn patrons, request removals or manage staff.
+
+To get help, open **Overview**, optionally enter a landmark such as “Upstairs bar” and press **Call Security**. The request shares your name and position at that moment. If no responders are connected, contact security directly. The connection count includes recently active members and does not confirm anyone saw your call.
+
+**Bouncers, Head Bouncers and Venue Owners** connected to the same team get a ring, a Dalamud notification and a local chat message even with the tablet closed. Open the tablet for a flashing banner with directions and relative height. Directions update as you move toward the original spot. **Dismiss on this tablet** leaves other responders’ alerts intact. To mute the sound, uncheck **Settings → Ring when staff call security**.
+
+Allow a few seconds for delivery. Each call expires after 90 seconds. Staff can replace their request after 30 seconds. The relay receives a single position per press and removes expired calls on the next team access. Calls stay out of incident history. Local chat and notifications may remain visible.
 
 ## Create a team
 
 1. Enter the venue’s main hall. Open `/bouncer` and choose **Staff** or **Create or join a team**.
 2. Enter a venue name if the estate has no local profile. Choose **Create Venue** once. You become Venue Owner of this team. Creating a separate team at the same house grants no access to other teams, their records or FFXIV estate rights.
 3. Select **Invitation role** and click **Generate Join Code**. Use **Copy Join Code** to share the 16-character code privately with one person. Each code expires in 15 minutes or after one use. Repeat for each new staff member. Cancel outstanding codes if one leaks.
-4. Check each new member’s character and home world before relying on the membership. Anyone with an unused invite and the correct estate information could claim it. Character identity and estate location are client-reported. Consider inviting as Bouncer first and assigning higher roles after checking.
+4. Check each new member’s character and home world before relying on the membership. Anyone with an unused invite and the correct estate information could claim it. Character identity and estate location are client-reported. Consider inviting as Regular Staff first and assigning higher roles after checking.
 
 ## Join or return
 
@@ -34,12 +46,13 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 Hosted mode uses the Eorzean Bouncer service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.4.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.6.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
 | Role | Main tasks |
 | --- | --- |
+| Regular Staff | View active watches and strike counts, call security and log your shift. |
 | Bouncer | Work from Patrons and Watchlist. Warn guests, check strikes, ask a guest to leave or submit a removal request. |
 | Head Bouncer | All bouncer tools plus team incident history, strike totals and an on-duty counter. |
 | Upper Management | All floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
@@ -81,7 +94,7 @@ Drag the shield or app name to move the tablet. Resize it with the lower-right g
 - **Bar from property** and **Review & bar** require staff confirmation. The plugin checks the patron, venue, role, protection and approval state before attempting the native menu. FFXIV enforces Estate Holder Rights.
 - **Manual review** lets you handle registration in the game. If an option is unavailable, a prompt differs or the game requires another acknowledgment, automation stops. Check the barred list before retrying.
 
-Two test teams in the same hall had separate records. The hosted service rejected expired or reused codes in automated tests and denied access after revocation. Live FFXIV behavior and Windows sign-in storage remain unverified. With a consenting volunteer and preview enabled, use **Preview account bar** and select **No** if the game prompt opens. Preview can still approve an existing staff request.
+Two test teams in the same hall had separate records and security calls. The hosted service blocked watchlist edits by Regular Staff. The in-game ring still needs verification. The hosted service rejected expired or reused codes in automated tests and denied access after revocation. Live FFXIV behavior and Windows sign-in storage remain unverified. With a consenting volunteer and preview enabled, use **Preview account bar** and select **No** if the game prompt opens. Preview can still approve an existing staff request.
 
 ## Install in Dalamud
 
@@ -104,7 +117,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.5.0](./EorzeanBouncer-0.5.0.zip) | `52a8a55550cc574bff2397561173ee97f2af29d5b42a6f6dfb1791898011d31b` |
-| [Optional self-hosted relay 0.4.0](./EorzeanBouncer-Relay-0.4.0.zip) | `fbfaba547c85378969cb42d8f27af925cafb74263f767f5c67909db215269568` |
+| [Plugin 0.6.0](./EorzeanBouncer-0.6.0.zip) | `d115a4ecaf8fc6f8f086ec34fc68139a7b9dc0c739133e52e830159cefcbcf07` |
+| [Optional self-hosted relay 0.6.0](./EorzeanBouncer-Relay-0.6.0.zip) | `8321f71da6e8a7d3fe4b69b227e75fa904aa5ce86b7771fcb830b1f87916ddcf` |
 
-[Previous 0.4.0 plugin](./EorzeanBouncer-0.4.0.zip) supports local and self-hosted venues only. Back up your configuration and recovery key before rolling back.
+[Previous 0.5.0 plugin](./EorzeanBouncer-0.5.0.zip) lacks Regular Staff and security calls. Back up your configuration and recovery key before rolling back.
