@@ -1,11 +1,11 @@
 # Eorzean Bouncer
-**Version 0.8.0 beta · Dalamud API 15**
+**Plugin 0.8.0 beta · Relay 0.8.1 · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.8.0** for owner security calls and automatic Shift Chat alerts. If you host your own relay, upgrade it to 0.8.0 too. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.8.0** for owner security calls and automatic Shift Chat alerts. Hosted teams already have named **On my way** messages with plugin v0.8.0. If you host your own relay, upgrade the server to [v0.8.1](./EorzeanBouncer-Relay-0.8.1.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -15,7 +15,11 @@ Everyone on the team, including newly joined members, can read the latest 50 mes
 
 ## Respond to a security call
 
-Bouncers, Head Bouncers and Venue Owners can select **On my way** on an active call. The caller and other responders see each responder’s name. A second person can respond to the same call. The caller also gets a local notification with the tablet closed. The list expires with the call after 90 seconds. Sending another call starts a fresh list.
+Bouncers, Head Bouncers and Venue Owners can select **On my way** on an active call. Everyone on the team sees a Shift Chat message naming the responder and the caller.
+
+> Door Guard is on the way to help Floor Staff.
+
+Each responder gets one message per call, even if they click twice. The message omits coordinates, location labels and incident notes. The caller also gets a local notification with the tablet closed. The response list expires with the call after 90 seconds. The message follows the usual Shift Chat retention period.
 
 ## Delete an old venue profile
 
@@ -68,7 +72,7 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 Hosted mode uses the Eorzean Bouncer service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.8.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.8.1.zip) includes its own setup guide.
 
 ## Choose the right screen
 
@@ -140,6 +144,6 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 | Download | SHA-256 |
 | --- | --- |
 | [Plugin 0.8.0](./EorzeanBouncer-0.8.0.zip) | `33e1c0beb67c21655d81aa7d49e764837e017da1dfd0789ad197ce0b32d1dcbb` |
-| [Optional self-hosted relay 0.8.0](./EorzeanBouncer-Relay-0.8.0.zip) | `60f95e57c18f7784aed1a3bd43224e814ff23f78068174e98deaf9112518fc63` |
+| [Optional self-hosted relay 0.8.1](./EorzeanBouncer-Relay-0.8.1.zip) | `859f46b8e9be65a37c8b6c7bf5d4178b7ed81746650f0e7d9a573769812c0f7f` |
 
 [Previous 0.7.0 plugin](./EorzeanBouncer-0.7.0.zip) lacks the owner Call Security button and highlighted alerts. Back up your configuration and recovery key before rolling back.
