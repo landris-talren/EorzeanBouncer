@@ -3,8 +3,8 @@
     "Author": "Eorzean Bouncer",
     "Name": "Eorzean Bouncer",
     "InternalName": "EorzeanBouncer",
-    "AssemblyVersion": "0.4.0.0",
-    "Description": "Use /bouncer for role-based venue security, shared warning strikes, watchlists and removal requests. A staff-confirmed property bar blocks the account for 10 days. Optional live sync shares identity, presence and records with a private relay.",
+    "AssemblyVersion": "0.5.0.0",
+    "Description": "Use /bouncer for venue security, shared warning strikes and role-based removal review. Optional hosted Shift Team sync shares identity, estate, presence and live records with the service. A confirmed property bar blocks the account for 10 days.",
     "ApplicableVersion": "any",
     "Tags": [
       "housing",
@@ -19,13 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Venue security dashboard for authorized estate staff.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.4.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.4.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.4.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.5.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.5.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.5.0.zip",
     "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797788489,
-    "Changelog": "0.4.0 beta adds role-specific screens, warning history and automatic watches. Each submitted or confirmed warning adds one strike. Only Upper Management and Venue Owners review removals. Existing Head Security staff become Head Bouncers. Live venues must update the relay and all staff clients to 0.4.0. In-game testing is pending."
+    "LastUpdate": 1797789890,
+    "Changelog": "0.5.0 beta adds hosted Shift Team. In the main hall, open Staff to create a venue or join with a single-use 15-minute code. Use Reconnect on later visits. Keep your recovery key private. Local and self-hosted records stay separate. In-game testing is pending."
   }
 ]
