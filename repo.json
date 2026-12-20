@@ -3,8 +3,8 @@
     "Author": "Eorzean Bouncer",
     "Name": "Eorzean Bouncer",
     "InternalName": "EorzeanBouncer",
-    "AssemblyVersion": "0.3.2.0",
-    "Description": "Open /bouncer to manage patrons, send warnings, request that a guest leave and review incidents. A staff-confirmed property bar blocks the account for 10 days. Optional live sync shares identity, presence and records with a private relay.",
+    "AssemblyVersion": "0.4.0.0",
+    "Description": "Use /bouncer for role-based venue security, shared warning strikes, watchlists and removal requests. A staff-confirmed property bar blocks the account for 10 days. Optional live sync shares identity, presence and records with a private relay.",
     "ApplicableVersion": "any",
     "Tags": [
       "housing",
@@ -19,13 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Venue security dashboard for authorized estate staff.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.2.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.2.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.2.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.4.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.4.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.4.0.zip",
     "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797787122,
-    "Changelog": "0.3.2 beta adds Request to Leave in Patrons. One click sends a private tell, even in Preview only. The guest can return immediately. The request is logged separately and shares the five-second warning cooldown. Live sync requires relay 0.3.2 or later. Local users only need the plugin. In-game testing is pending."
+    "LastUpdate": 1797788489,
+    "Changelog": "0.4.0 beta adds role-specific screens, warning history and automatic watches. Each submitted or confirmed warning adds one strike. Only Upper Management and Venue Owners review removals. Existing Head Security staff become Head Bouncers. Live venues must update the relay and all staff clients to 0.4.0. In-game testing is pending."
   }
 ]

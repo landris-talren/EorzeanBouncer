@@ -1,27 +1,50 @@
 # Eorzean Bouncer
-**Version 0.3.2 beta · Dalamud API 15**
+**Version 0.4.0 beta · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
-## Request to Leave
+## Update to 0.4.0
 
-Update **Eorzean Bouncer** in `/xlplugins` using the existing repository URL. Open `/bouncer`, choose **Patrons**, verify the guest’s name and home world, then click **Request to Leave**. One click submits this private tell immediately, even with **Preview only** enabled.
+Open `/xlplugins` and update **Eorzean Bouncer**. The repository URL stays the same. Local users only need the plugin.
+
+**Live venues must update the relay and all staff clients to 0.4.0.** Back up the venue store and configuration, then follow `RELAY.md` in the [relay download](./EorzeanBouncer-Relay-0.4.0.zip). Older relays still give Head Security access to removal reviews.
+
+## Choose the right screen
+
+| Role | Main tasks |
+| --- | --- |
+| Bouncer | Work from Patrons and Watchlist. Warn guests, check strikes, ask a guest to leave or submit a removal request. |
+| Head Bouncer | All bouncer tools plus team incident history, strike totals and an on-duty counter. |
+| Upper Management | All floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
+| Venue Owner | All management tools plus live role assignments, staff access, protected guests, templates and retention. |
+
+The owner assigns live roles in **Staff → Staff role**. Existing Head Security staff become Head Bouncers. Grant Upper Management explicitly to anyone who needs removal review. For offline use, select **Venue → Local workflow**. Offline role choices change the interface on that computer. The relay enforces live access.
+
+## Warning strikes
+
+A reminder or final warning submitted to FFXIV adds one strike. For copied tells, send the message yourself and click **Record warning sent** once. A draft, a request to leave and a removal request add zero. FFXIV can reject chat after submission. Check game chat for errors.
+
+Each warning puts the guest on watch. Their count appears in **Patrons** and **Watchlist**. Open **Warning history** to see the message, staff member and time. Clearing a watch keeps the count. Select **Include patrons with strikes whose watch was cleared** to find them later. The next warning starts a new watch. Strikes never trigger a removal or a ban.
+
+The plugin counts retained warning records per venue, character name and home world, including older warnings. A later manual clear takes precedence. Expired warnings drop out of the count under the venue’s retention policy, except for a warning needed to preserve an active watch. Retention is unlimited by default.
+
+## Request removal or ask a guest to leave
+
+For staff review, select a guest in **Patrons**, enter an **Incident reason** and click **Request removal**. Live staff get a receipt when the relay accepts it. Only Upper Management and the Venue Owner see the queue, decisions and outcomes. In local mode the request stays on this computer until you share a packet from **Settings**. Send packets only to trusted staff. Management packets can contain confidential reviews.
+
+For a private message, in **Patrons**, select the guest by name and home world, then click **Request to Leave**. The plugin submits one private tell, including when Preview only is enabled.
 
 > Hi, this is venue staff. Please leave the venue now. Thank you.
 
-The guest decides whether to leave and can return immediately. The button leaves warnings, watchlists and property access unchanged. It shares a five-second cooldown with warning tells. **Incidents** records the request separately. Check game chat for delivery errors.
-
-**Local mode** only needs the plugin update. If you use **live staff sync**, the server operator must also [download relay 0.3.2](./EorzeanBouncer-Relay-0.3.2.zip) and follow the upgrade instructions in `RELAY.md` inside the ZIP. Older relays reject the request before the tell is sent.
+The guest decides whether to leave and can return immediately. The button leaves warnings, watches, ejection requests and property access unchanged. It shares the five-second cooldown with warning tells. Staff can check **Incidents** for a prepared or submitted request. Check chat for delivery errors.
 
 ## Tablet controls
 
 ![Eorzean Bouncer tablet overview with sample venue data](./EorzeanBouncer-Tablet-Preview.png)
 
-*Offline preview with sample data. In-game fonts and spacing may vary.*
+*Earlier tablet preview with sample data. The current menu and counters depend on your role.*
 
 Drag the shield or app name to move the tablet. Resize it with the lower-right grip. When the menu collapses to icons, hover over an icon to see its label. Select a counter to open the corresponding page, or use the bottom bar to return to Overview.
-
-Your venue profiles, staff permissions and moderation settings carry over from 0.3.1.
 
 ## Before your first shift
 
@@ -31,7 +54,7 @@ Your venue profiles, staff permissions and moderation settings carry over from 0
 - **Bar from property** and **Review & bar** require staff confirmation. The plugin checks the patron, venue, role, protection and approval state before attempting the native menu. FFXIV enforces Estate Holder Rights.
 - **Manual review** lets you handle registration in the game. If an option is unavailable, a prompt differs or the game requires another acknowledgment, automation stops. Check the barred list before retrying.
 
-This beta passed 112 automated checks. Live game behavior remains unverified. With a consenting volunteer and preview enabled, use **Preview account bar** and select **No** if the game prompt opens. Preview can still approve an existing staff request.
+This beta passed 145 automated checks. Live game behavior remains unverified. With a consenting volunteer and preview enabled, use **Preview account bar** and select **No** if the game prompt opens. Preview can still approve an existing staff request.
 
 ## Install in Dalamud
 
@@ -56,7 +79,9 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.3.2](./EorzeanBouncer-0.3.2.zip) | `e61837901bcfe66acb71f0ea28a7571a59d790d1f1728a96aaf6d22a66420c9a` |
-| [Optional relay 0.3.2](./EorzeanBouncer-Relay-0.3.2.zip) | `8902a2a4f910a0090b739956b9d9825f9f6aafa87933e4e8c58db967dfbba8f3` |
+| [Plugin 0.4.0](./EorzeanBouncer-0.4.0.zip) | `aee8b0860756e943ebe0cb1385659eb95f216e7873f8771b5f35b827e6d64b7e` |
+| [Optional relay 0.4.0](./EorzeanBouncer-Relay-0.4.0.zip) | `fbfaba547c85378969cb42d8f27af925cafb74263f767f5c67909db215269568` |
 
-[Previous 0.3.1 plugin for manual rollback](./EorzeanBouncer-0.3.1.zip)
+[Previous 0.3.2 plugin](./EorzeanBouncer-0.3.2.zip) · [Previous 0.3.2 relay](./EorzeanBouncer-Relay-0.3.2.zip)
+
+If you roll back, restore the matching pre-upgrade backup. The previous version uses different role permissions.
