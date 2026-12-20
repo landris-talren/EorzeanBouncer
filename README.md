@@ -1,11 +1,11 @@
 # Eorzean Bouncer
-**Plugin 0.8.0 beta · Relay 0.8.1 · Dalamud API 15**
+**Plugin 0.9.0 beta · Relay 0.9.0 · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.8.0** for owner security calls and automatic Shift Chat alerts. Hosted teams already have named **On my way** messages with plugin v0.8.0. If you host your own relay, upgrade the server to [v0.8.1](./EorzeanBouncer-Relay-0.8.1.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Install **v0.9.0** to use **Resolved**. The hosted service is already updated. If you host your own relay, upgrade the server to [v0.9.0](./EorzeanBouncer-Relay-0.9.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -19,7 +19,17 @@ Bouncers, Head Bouncers and Venue Owners can select **On my way** on an active c
 
 > Door Guard is on the way to help Floor Staff.
 
-Each responder gets one message per call, even if they click twice. The message omits coordinates, location labels and incident notes. The caller also gets a local notification with the tablet closed. The response list expires with the call after 90 seconds. The message follows the usual Shift Chat retention period.
+Each responder gets one message per call, even if they click twice. The message omits coordinates, location labels and incident notes. The caller also gets a local notification with the tablet closed. The response list disappears when the call closes or expires. The message follows the usual Shift Chat retention period.
+
+## Resolve a security call
+
+After selecting **On my way**, choose **Resolved** on the call banner once you’ve handled the situation. If you dismissed the banner, open **Shift Chat** and find the original request. The button is available there while the call is active.
+
+Only responders who joined that call can close it. The first person to select **Resolved** closes it for the whole team and posts one green **RESOLVED** notice in Shift Chat.
+
+> Door Guard handled the situation for Floor Staff. The call is resolved.
+
+The notice omits the location and incident notes. Calls expire 90 seconds after the original request. Expired or replaced calls close without a resolution notice.
 
 ## Delete an old venue profile
 
@@ -72,7 +82,7 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 Hosted mode uses the Eorzean Bouncer service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.8.1.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.9.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
@@ -143,7 +153,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.8.0](./EorzeanBouncer-0.8.0.zip) | `33e1c0beb67c21655d81aa7d49e764837e017da1dfd0789ad197ce0b32d1dcbb` |
-| [Optional self-hosted relay 0.8.1](./EorzeanBouncer-Relay-0.8.1.zip) | `859f46b8e9be65a37c8b6c7bf5d4178b7ed81746650f0e7d9a573769812c0f7f` |
+| [Plugin 0.9.0](./EorzeanBouncer-0.9.0.zip) | `178607d6ecbdee5208670df35b420fbda1034b175aac7a84ff6760431cc4570e` |
+| [Optional self-hosted relay 0.9.0](./EorzeanBouncer-Relay-0.9.0.zip) | `3ba8be9be827288da68a9d9f63c5fe459a47f47d58ebe5ed66def9d42fa3e0eb` |
 
-[Previous 0.7.0 plugin](./EorzeanBouncer-0.7.0.zip) lacks the owner Call Security button and highlighted alerts. Back up your configuration and recovery key before rolling back.
+[Previous 0.8.0 plugin](./EorzeanBouncer-0.8.0.zip) lacks the Resolved button. Back up your configuration and recovery key before rolling back.
