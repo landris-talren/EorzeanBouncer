@@ -1,11 +1,11 @@
 # Eorzean Bouncer
-**Plugin 0.12.0 beta · Relay 0.10.0 · Dalamud API 15**
+**Plugin 0.12.1 beta · Relay 0.10.0 · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Version **0.12.0** includes the redesigned dashboard and a draggable mini tablet. The hosted service is ready. Self-hosted teams can keep using [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Version **0.12.1** adds a repeating visual alert to the mini tablet for unanswered security calls. The hosted service is ready. Self-hosted teams can keep using [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -49,7 +49,7 @@ All five roles can press **Call Security** on Overview while on duty. The call p
 
 The request shares your current position with security once. If no responders are connected, contact security directly. The connection count includes recently active members and does not confirm anyone saw your call.
 
-**Security, Head of Security and Venue Owners** connected to the same team get a ring, a Dalamud notification and a local chat message even with the tablet closed. The tablet shield shakes briefly when a page arrives. Open the tablet for a flashing banner with directions and relative height. Directions update as you move toward the original spot. **Dismiss on this tablet** leaves other responders’ alerts intact. To mute the sound, uncheck **Settings → Ring when staff call security**.
+**Security, Head of Security and Venue Owners** connected to the same team get a ring, a Dalamud notification and a local chat message even with the tablet closed. The full tablet’s shield shakes briefly when a page arrives. The minimized tablet pulses red and shakes in short bursts while a call needs a response. Open the tablet for a flashing banner with directions and relative height. Directions update as you move toward the original spot. **Dismiss on this tablet** leaves other responders’ alerts intact. To mute the sound, uncheck **Settings → Ring when staff call security**.
 
 Allow a few seconds for delivery. Each call expires after 90 seconds. Staff can replace their request after 30 seconds. The relay receives a single position per press and removes expired calls on the next team access. Position snapshots stay out of incident history. Local chat and notifications may remain visible.
 
@@ -130,7 +130,11 @@ Select **−** next to the close button. Drag the mini tablet to move it, then c
 
 The mini tablet shows local time, venue, duty status and notifications. Security calls take priority. Chat text and incident details stay hidden. Minimizing keeps your shift active and leaves unread messages unread.
 
-*Both previews are simulated with sample data. Available controls depend on your role.*
+When you receive a security page, the mini tablet pulses red and shakes in short bursts. The sound plays once per call. When a responder selects **On my way**, the animation stops at the next team update and **Security on the way** appears in green. If another call still needs a response, the alert continues. Each call expires after 90 seconds. **Dismiss on this tablet** silences only your own alert.
+
+[Watch the mini tablet alert and response (7-second MP4)](./EorzeanBouncer-0.12.1-Alert.mp4)
+
+*The previews are simulated with sample data. Available controls depend on your role.*
 
 ## Before your first shift
 
@@ -163,7 +167,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.12.0](./EorzeanBouncer-0.12.0.zip) | `e16e5470e05b8e501f89d0ec08f53c9ccb408ce9e22e17a7ba315a57194163e1` |
+| [Plugin 0.12.1](./EorzeanBouncer-0.12.1.zip) | `381b2bf8b24f78e077eb9145277c155b23c5932b22ca858e226769a0d8fcabbf` |
 | [Optional self-hosted relay 0.10.0](./EorzeanBouncer-Relay-0.10.0.zip) | `50e10d768936caef5bd2d91b7b4f71a802566af33f3bcbd331b2de2cc8f34f9b` |
 
-[Previous 0.10.1 plugin](./EorzeanBouncer-0.10.1.zip). Back up your configuration and recovery key before rolling back.
+[Previous 0.12.0 plugin](./EorzeanBouncer-0.12.0.zip). Back up your configuration and recovery key before rolling back.
