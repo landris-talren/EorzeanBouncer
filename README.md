@@ -1,11 +1,27 @@
 # Eorzean Bouncer
-**Version 0.6.0 beta · Dalamud API 15**
+**Version 0.7.0 beta · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.6.0** before assigning Regular Staff or using security calls. Older clients cannot ring for these calls. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.7.0** to use Shift Chat and On my way. If you host your own relay, upgrade it to 0.7.0 too. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+
+## Shift Chat
+
+Open **Shift Chat** on the tablet after connecting to Shift Team. All five roles, including Regular Staff and Venue Owners, can read and send messages in the same team. Type a message and select **Send** or press Enter. A red dot marks unread chat. Messages appear newest first, with the sender’s character, role and local time.
+
+Everyone on the team, including newly joined members, can read the latest 50 messages from the past six hours. Keep confidential reviews and recovery keys out of chat. Messages are limited to 280 characters, with two seconds between posts. The relay prunes expired messages the next time the team is accessed. Messages stay separate from incident records and in-game chat.
+
+## Respond to a security call
+
+Bouncers, Head Bouncers and Venue Owners can select **On my way** on an active call. The caller and other responders see each responder’s name. A second person can respond to the same call. The caller also gets a local notification with the tablet closed. The list expires with the call after 90 seconds. Sending another call starts a fresh list.
+
+## Delete an old venue profile
+
+Open **Venue → Saved venue profiles** from anywhere. Find the estate by name and address. Choose **Delete venue profile** and confirm with **Delete permanently**. For a connected venue, go off duty or disconnect first.
+
+This removes the offline records and saved sign-ins for all characters at that estate on this device. Back up any recovery keys you want to keep. The shared team, its records and team memberships stay intact. To end someone’s team access, the Venue Owner can use **Staff → Revoke**.
 
 ## Call security
 
@@ -46,7 +62,7 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 Hosted mode uses the Eorzean Bouncer service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.6.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.7.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
@@ -117,7 +133,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.6.0](./EorzeanBouncer-0.6.0.zip) | `d115a4ecaf8fc6f8f086ec34fc68139a7b9dc0c739133e52e830159cefcbcf07` |
-| [Optional self-hosted relay 0.6.0](./EorzeanBouncer-Relay-0.6.0.zip) | `8321f71da6e8a7d3fe4b69b227e75fa904aa5ce86b7771fcb830b1f87916ddcf` |
+| [Plugin 0.7.0](./EorzeanBouncer-0.7.0.zip) | `65121e3e6972c28548c5c97ca347d6338b8215a42c16d5b0206cfcb382924801` |
+| [Optional self-hosted relay 0.7.0](./EorzeanBouncer-Relay-0.7.0.zip) | `9c1acd6df57230aae0b5641de5d9c85587e6316e63dd8baf07819b4fc52d5ef1` |
 
-[Previous 0.5.0 plugin](./EorzeanBouncer-0.5.0.zip) lacks Regular Staff and security calls. Back up your configuration and recovery key before rolling back.
+[Previous 0.6.0 plugin](./EorzeanBouncer-0.6.0.zip) lacks Shift Chat and On my way. Back up your configuration and recovery key before rolling back.
