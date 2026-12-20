@@ -1,11 +1,11 @@
 # Eorzean Bouncer
-**Version 0.7.0 beta · Dalamud API 15**
+**Version 0.8.0 beta · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.7.0** to use Shift Chat and On my way. If you host your own relay, upgrade it to 0.7.0 too. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Update everyone to **v0.8.0** for owner security calls and automatic Shift Chat alerts. If you host your own relay, upgrade it to 0.8.0 too. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -29,11 +29,17 @@ This removes the offline records and saved sign-ins for all characters at that e
 
 **Regular Staff** can search active watches by name or home world and see strike counts. They can log their own shifts. They cannot change watches, read incident details, warn patrons, request removals or manage staff.
 
-To get help, open **Overview**, optionally enter a landmark such as “Upstairs bar” and press **Call Security**. The request shares your name and position at that moment. If no responders are connected, contact security directly. The connection count includes recently active members and does not confirm anyone saw your call.
+**Regular Staff and Venue Owners** can open **Overview**, enter an optional landmark such as “Upstairs bar” and press **Call Security**. This pages security without adding an incident.
 
-**Bouncers, Head Bouncers and Venue Owners** connected to the same team get a ring, a Dalamud notification and a local chat message even with the tablet closed. Open the tablet for a flashing banner with directions and relative height. Directions update as you move toward the original spot. **Dismiss on this tablet** leaves other responders’ alerts intact. To mute the sound, uncheck **Settings → Ring when staff call security**.
+**Bouncers, Head Bouncers, Upper Management and Venue Owners** can also choose **Request immediate staff assistance**. This pages security and logs an incident with the assistance note.
 
-Allow a few seconds for delivery. Each call expires after 90 seconds. Staff can replace their request after 30 seconds. The relay receives a single position per press and removes expired calls on the next team access. Calls stay out of incident history. Local chat and notifications may remain visible.
+Both live buttons post one highlighted alert in **Shift Chat** with the caller’s name. Coordinates, landmarks and assistance notes stay out of the team message. Both buttons share a 30-second cooldown. The caller gets no self-page and cannot respond to their own call. Offline emergency logs stay local.
+
+The request shares your current position with security once. If no responders are connected, contact security directly. The connection count includes recently active members and does not confirm anyone saw your call.
+
+**Bouncers, Head Bouncers and Venue Owners** connected to the same team get a ring, a Dalamud notification and a local chat message even with the tablet closed. The tablet shield shakes briefly when a page arrives. Open the tablet for a flashing banner with directions and relative height. Directions update as you move toward the original spot. **Dismiss on this tablet** leaves other responders’ alerts intact. To mute the sound, uncheck **Settings → Ring when staff call security**.
+
+Allow a few seconds for delivery. Each call expires after 90 seconds. Staff can replace their request after 30 seconds. The relay receives a single position per press and removes expired calls on the next team access. Position snapshots stay out of incident history. Local chat and notifications may remain visible.
 
 ## Create a team
 
@@ -62,7 +68,7 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 Hosted mode uses the Eorzean Bouncer service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.7.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.8.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
@@ -72,7 +78,7 @@ Local history and existing self-hosted teams remain separate. Connecting creates
 | Bouncer | Work from Patrons and Watchlist. Warn guests, check strikes, ask a guest to leave or submit a removal request. |
 | Head Bouncer | All bouncer tools plus team incident history, strike totals and an on-duty counter. |
 | Upper Management | All floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
-| Venue Owner | All management tools plus live role assignments, staff access, protected guests, templates and retention. |
+| Venue Owner | All staff and management tools, including Call Security, strike totals, duty counts, role assignments, protected guests, templates and retention. |
 
 The owner assigns live roles in **Staff → Staff role**. Existing Head Security staff become Head Bouncers. Grant Upper Management explicitly to anyone who needs removal review. For offline use, select **Venue → Local workflow**. Offline role choices change the interface on that computer. The relay enforces live access.
 
@@ -133,7 +139,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.7.0](./EorzeanBouncer-0.7.0.zip) | `65121e3e6972c28548c5c97ca347d6338b8215a42c16d5b0206cfcb382924801` |
-| [Optional self-hosted relay 0.7.0](./EorzeanBouncer-Relay-0.7.0.zip) | `9c1acd6df57230aae0b5641de5d9c85587e6316e63dd8baf07819b4fc52d5ef1` |
+| [Plugin 0.8.0](./EorzeanBouncer-0.8.0.zip) | `33e1c0beb67c21655d81aa7d49e764837e017da1dfd0789ad197ce0b32d1dcbb` |
+| [Optional self-hosted relay 0.8.0](./EorzeanBouncer-Relay-0.8.0.zip) | `60f95e57c18f7784aed1a3bd43224e814ff23f78068174e98deaf9112518fc63` |
 
-[Previous 0.6.0 plugin](./EorzeanBouncer-0.6.0.zip) lacks Shift Chat and On my way. Back up your configuration and recovery key before rolling back.
+[Previous 0.7.0 plugin](./EorzeanBouncer-0.7.0.zip) lacks the owner Call Security button and highlighted alerts. Back up your configuration and recovery key before rolling back.
