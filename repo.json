@@ -3,8 +3,8 @@
     "Author": "Eorzean Bouncer",
     "Name": "Eorzean Bouncer",
     "InternalName": "EorzeanBouncer",
-    "AssemblyVersion": "0.3.1.0",
-    "Description": "Open /bouncer to manage patrons, send warning tells and review requests. A staff-confirmed bar can automatically complete a 10-day account-wide bar through the game menu. Optional live sync shares identity, presence and records with a private relay.",
+    "AssemblyVersion": "0.3.2.0",
+    "Description": "Open /bouncer to manage patrons, send warnings, request that a guest leave and review incidents. A staff-confirmed property bar blocks the account for 10 days. Optional live sync shares identity, presence and records with a private relay.",
     "ApplicableVersion": "any",
     "Tags": [
       "housing",
@@ -19,13 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Venue security dashboard for authorized estate staff.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.1.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.2.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.2.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.2.zip",
     "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797785097,
-    "Changelog": "0.3.1 beta introduces a resizable tablet, a collapsible side menu and clickable overview counters. Drag the shield to move the tablet. Tap the bottom bar to return home. Staff permissions and moderation settings are unchanged. Enable Settings → Preview only before testing a 10-day account bar. Live game behavior remains unverified."
+    "LastUpdate": 1797787122,
+    "Changelog": "0.3.2 beta adds Request to Leave in Patrons. One click sends a private tell, even in Preview only. The guest can return immediately. The request is logged separately and shares the five-second warning cooldown. Live sync requires relay 0.3.2 or later. Local users only need the plugin. In-game testing is pending."
   }
 ]
