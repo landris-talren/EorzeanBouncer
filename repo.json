@@ -3,7 +3,7 @@
     "Author": "Eorzean Bouncer",
     "Name": "Eorzean Bouncer",
     "InternalName": "EorzeanBouncer",
-    "AssemblyVersion": "0.3.0.0",
+    "AssemblyVersion": "0.3.1.0",
     "Description": "Open /bouncer to manage patrons, send warning tells and review requests. A staff-confirmed bar can automatically complete a 10-day account-wide bar through the game menu. Optional live sync shares identity, presence and records with a private relay.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -19,13 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Venue security dashboard for authorized estate staff.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.1.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/EorzeanBouncer-0.3.1.zip",
     "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797784000,
-    "Changelog": "0.3.0 beta adds one-click warning tells and staff-confirmed native bar automation. Before testing a bar, enable Settings → Preview only. With preview off, confirming in the plugin may complete the account-wide 10-day bar without a second prompt. Preview does not suppress tells. Live game behavior remains unverified."
+    "LastUpdate": 1797785097,
+    "Changelog": "0.3.1 beta introduces a resizable tablet, a collapsible side menu and clickable overview counters. Drag the shield to move the tablet. Tap the bottom bar to return home. Staff permissions and moderation settings are unchanged. Enable Settings → Preview only before testing a 10-day account bar. Live game behavior remains unverified."
   }
 ]
