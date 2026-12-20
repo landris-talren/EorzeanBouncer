@@ -1,11 +1,11 @@
 # Eorzean Bouncer
-**Plugin 0.9.0 beta · Relay 0.9.0 · Dalamud API 15**
+**Plugin 0.10.1 beta · Relay 0.10.0 · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Install **v0.9.0** to use **Resolved**. The hosted service is already updated. If you host your own relay, upgrade the server to [v0.9.0](./EorzeanBouncer-Relay-0.9.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Version **0.10.1** combines security calls, adds location to Shift Chat and shows the result of watchlist and removal actions beside the buttons. The hosted service is already updated. If you host your own relay, upgrade the server to [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -15,7 +15,7 @@ Everyone on the team, including newly joined members, can read the latest 50 mes
 
 ## Respond to a security call
 
-Bouncers, Head Bouncers and Venue Owners can select **On my way** on an active call. Everyone on the team sees a Shift Chat message naming the responder and the caller.
+Security, Head of Security and Venue Owners can select **On my way** on an active call. Everyone on the team sees a Shift Chat message naming the responder and the caller.
 
 > Door Guard is on the way to help Floor Staff.
 
@@ -43,15 +43,13 @@ This removes the offline records and saved sign-ins for all characters at that e
 
 **Regular Staff** can search active watches by name or home world and see strike counts. They can log their own shifts. They cannot change watches, read incident details, warn patrons, request removals or manage staff.
 
-**Regular Staff and Venue Owners** can open **Overview**, enter an optional landmark such as “Upstairs bar” and press **Call Security**. This pages security without adding an incident.
+All five roles can press **Call Security** on Overview while on duty. The call pages connected responders and posts the caller’s name and current X, Y and Z coordinates in **Shift Chat**. You can add a landmark such as “Upstairs bar”. Everyone on the team can read this location in the latest 50 messages for up to six hours, even after resolution. Older clients keep their original location privacy when calling.
 
-**Bouncers, Head Bouncers, Upper Management and Venue Owners** can also choose **Request immediate staff assistance**. This pages security and logs an incident with the assistance note.
-
-Both live buttons post one highlighted alert in **Shift Chat** with the caller’s name. Coordinates, landmarks and assistance notes stay out of the team message. Both buttons share a 30-second cooldown. The caller gets no self-page and cannot respond to their own call. Offline emergency logs stay local.
+**Log as incident** starts unchecked. Security, Head of Security, Upper Management and Venue Owners can check it and enter an optional note. One click then creates an assistance record as well as sending the page. The note stays in incident history and never appears in Shift Chat. Offline entries stay local.
 
 The request shares your current position with security once. If no responders are connected, contact security directly. The connection count includes recently active members and does not confirm anyone saw your call.
 
-**Bouncers, Head Bouncers and Venue Owners** connected to the same team get a ring, a Dalamud notification and a local chat message even with the tablet closed. The tablet shield shakes briefly when a page arrives. Open the tablet for a flashing banner with directions and relative height. Directions update as you move toward the original spot. **Dismiss on this tablet** leaves other responders’ alerts intact. To mute the sound, uncheck **Settings → Ring when staff call security**.
+**Security, Head of Security and Venue Owners** connected to the same team get a ring, a Dalamud notification and a local chat message even with the tablet closed. The tablet shield shakes briefly when a page arrives. Open the tablet for a flashing banner with directions and relative height. Directions update as you move toward the original spot. **Dismiss on this tablet** leaves other responders’ alerts intact. To mute the sound, uncheck **Settings → Ring when staff call security**.
 
 Allow a few seconds for delivery. Each call expires after 90 seconds. Staff can replace their request after 30 seconds. The relay receives a single position per press and removes expired calls on the next team access. Position snapshots stay out of incident history. Local chat and notifications may remain visible.
 
@@ -82,23 +80,25 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 Hosted mode uses the Eorzean Bouncer service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.9.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.10.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
 | Role | Main tasks |
 | --- | --- |
 | Regular Staff | View active watches and strike counts, call security and log your shift. |
-| Bouncer | Work from Patrons and Watchlist. Warn guests, check strikes, ask a guest to leave or submit a removal request. |
-| Head Bouncer | All bouncer tools plus team incident history, strike totals and an on-duty counter. |
+| Security | Work from Patrons and Watchlist. Warn guests, check strikes, ask a guest to leave or submit a removal request. |
+| Head of Security | All Security tools plus team incident history, strike totals and an on-duty counter. |
 | Upper Management | All floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
 | Venue Owner | All staff and management tools, including Call Security, strike totals, duty counts, role assignments, protected guests, templates and retention. |
 
-The owner assigns live roles in **Staff → Staff role**. Existing Head Security staff become Head Bouncers. Grant Upper Management explicitly to anyone who needs removal review. For offline use, select **Venue → Local workflow**. Offline role choices change the interface on that computer. The relay enforces live access.
+The owner assigns live roles in **Staff → Staff role**. Existing assignments and invitations keep their permissions. Grant Upper Management explicitly to anyone who needs removal review. For offline use, select **Venue → Local workflow**. Offline role choices change the interface on that computer. The relay enforces live access.
 
 ## Warning strikes
 
 A reminder or final warning submitted to FFXIV adds one strike. For copied tells, send the message yourself and click **Record warning sent** once. A draft, a request to leave and a removal request add zero. FFXIV can reject chat after submission. Check game chat for errors.
+
+For a manual watch, select a guest in **Patrons** and click **Add to watchlist**. The reason is optional. A manual watch adds zero strikes. After a successful save, the button changes to **Clear watch**.
 
 Each warning puts the guest on watch. Their count appears in **Patrons** and **Watchlist**. Open **Warning history** to see the message, staff member and time. Clearing a watch keeps the count. Select **Include patrons with strikes whose watch was cleared** to find them later. The next warning starts a new watch. Strikes never trigger a removal or a ban.
 
@@ -106,7 +106,7 @@ The plugin counts retained warning records per venue, character name and home wo
 
 ## Request removal or ask a guest to leave
 
-For staff review, select a guest in **Patrons**, enter an **Incident reason** and click **Request removal**. Live staff get a receipt when the relay accepts it. Only Upper Management and the Venue Owner see the queue, decisions and outcomes. In local mode the request stays on this computer until you share a packet from **Settings**. Send packets only to trusted staff. Management packets can contain confidential reviews.
+For staff review, select a guest in **Patrons**, enter an **Incident reason** and click **Request removal**. If the reason is missing, the tablet focuses the input. Check beneath the buttons for confirmation or errors. During a background refresh the tablet waits, then checks the selected character again before sending. Live staff get a receipt when the relay accepts the request. Only Upper Management and the Venue Owner see the queue, decisions and outcomes. In local mode the request stays on this computer until you share a packet from **Settings**. Send packets only to trusted staff. Management packets can contain confidential reviews.
 
 For a private message, in **Patrons**, select the guest by name and home world, then click **Request to Leave**. The plugin submits one private tell, including when Preview only is enabled.
 
@@ -127,7 +127,7 @@ Drag the shield or app name to move the tablet. Resize it with the lower-right g
 **Before testing a bar, enable Preview only in /bouncer → Settings.** With preview off, confirming in the plugin can complete the game’s registration without a second prompt. FFXIV ejects the patron and bars every character on their account for **10 days**. Only the main rightsholder can lift the bar early.
 
 - **Send warning tell** submits the displayed warning immediately, even in preview mode. Check game chat for delivery errors. **Copy tell instead** keeps the manual option.
-- **Bar from property** and **Review & bar** require staff confirmation. The plugin checks the patron, venue, role, protection and approval state before attempting the native menu. FFXIV enforces Estate Holder Rights.
+- **Bar from property** and **Review & bar** require staff confirmation. The plugin checks the patron, venue, role, protection and approval state before attempting the native menu. Verify that your character is a main or secondary rightsholder under **Social → Housing → Estate Settings → Estate Holder Rights**. A tablet role alone grants no in-game permissions. The complete automated bar remains unverified in FFXIV.
 - **Manual review** lets you handle registration in the game. If an option is unavailable, a prompt differs or the game requires another acknowledgment, automation stops. Check the barred list before retrying.
 
 Two test teams in the same hall had separate records and security calls. The hosted service blocked watchlist edits by Regular Staff. The in-game ring still needs verification. The hosted service rejected expired or reused codes in automated tests and denied access after revocation. Live FFXIV behavior and Windows sign-in storage remain unverified. With a consenting volunteer and preview enabled, use **Preview account bar** and select **No** if the game prompt opens. Preview can still approve an existing staff request.
@@ -153,7 +153,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.9.0](./EorzeanBouncer-0.9.0.zip) | `178607d6ecbdee5208670df35b420fbda1034b175aac7a84ff6760431cc4570e` |
-| [Optional self-hosted relay 0.9.0](./EorzeanBouncer-Relay-0.9.0.zip) | `3ba8be9be827288da68a9d9f63c5fe459a47f47d58ebe5ed66def9d42fa3e0eb` |
+| [Plugin 0.10.1](./EorzeanBouncer-0.10.1.zip) | `967b07bef4635bc13739ec6ddfc15289dc5f72624432ac2bcdf9e5d4adb695f8` |
+| [Optional self-hosted relay 0.10.0](./EorzeanBouncer-Relay-0.10.0.zip) | `50e10d768936caef5bd2d91b7b4f71a802566af33f3bcbd331b2de2cc8f34f9b` |
 
-[Previous 0.8.0 plugin](./EorzeanBouncer-0.8.0.zip) lacks the Resolved button. Back up your configuration and recovery key before rolling back.
+[Previous 0.9.0 plugin](./EorzeanBouncer-0.9.0.zip). Back up your configuration and recovery key before rolling back.
