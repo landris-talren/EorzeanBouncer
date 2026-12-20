@@ -1,11 +1,19 @@
 <img src="./images/icon.png" width="92" height="92" align="right" alt="Nightwatch crescent shield">
 
 # Nightwatch
-**Plugin 0.13.0 beta · Relay 0.10.0 · Dalamud API 15**
+**Plugin 0.13.1 beta · Relay 0.10.0 · Dalamud API 15**
 
 Use `/nightwatch` or `/nw` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 **Already using Eorzean Bouncer?** Update it in `/xlplugins` using the same feed. Nightwatch keeps your venue profiles and settings. The original `/bouncer` command still works for macros. All three commands toggle the tablet or restore it when minimized. If another plugin already owns a command, Nightwatch skips that command.
+
+## Tablet startup
+
+Opening a closed tablet shows the Nightwatch shield for 1.35 seconds. Click the screen to skip straight to the dashboard. An active security call skips or interrupts startup. Restoring the mini tablet takes you directly to your previous page.
+
+The shield also appears in the tablet header and on the idle mini tablet. The artwork is bundled for offline use.
+
+[Watch the startup preview (MP4)](./Nightwatch-0.13.1-Startup.mp4)
 
 ## Hosted Shift Team
 
@@ -171,7 +179,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.13.0](./Nightwatch-0.13.0.zip) | `a17e03bbb0fe662fcd0ec713416575899a67373335021ef5aabd526d901765c1` |
+| [Plugin 0.13.1](./Nightwatch-0.13.1.zip) | `0e194cebd3df36fff39c8d855fb19338d3151eb1a0c6dc3244884879773a4bfc` |
 | [Optional self-hosted relay 0.10.0](./EorzeanBouncer-Relay-0.10.0.zip) | `50e10d768936caef5bd2d91b7b4f71a802566af33f3bcbd331b2de2cc8f34f9b` |
 
-[Previous 0.12.1 plugin](./EorzeanBouncer-0.12.1.zip). Back up your configuration and recovery key before rolling back.
+[Previous 0.13.0 plugin](./Nightwatch-0.13.0.zip). Back up your configuration and recovery key before rolling back.
