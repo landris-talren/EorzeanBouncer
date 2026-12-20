@@ -1,11 +1,11 @@
 # Eorzean Bouncer
-**Plugin 0.10.1 beta · Relay 0.10.0 · Dalamud API 15**
+**Plugin 0.12.0 beta · Relay 0.10.0 · Dalamud API 15**
 
 Use `/bouncer` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 ## Hosted Shift Team
 
-Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Version **0.10.1** combines security calls, adds location to Shift Chat and shows the result of watchlist and removal actions beside the buttons. The hosted service is already updated. If you host your own relay, upgrade the server to [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+Update **Eorzean Bouncer** through `/xlplugins` using your existing feed. Version **0.12.0** includes the redesigned dashboard and a draggable mini tablet. The hosted service is ready. Self-hosted teams can keep using [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -116,11 +116,21 @@ The guest decides whether to leave and can return immediately. The button leaves
 
 ## Tablet controls
 
-![Eorzean Bouncer tablet overview with sample venue data](./EorzeanBouncer-Tablet-Preview.png)
+![Shift overview with the new header, security controls, venue counts and staff roles](./EorzeanBouncer-0.12.0-Preview.webp)
 
-*Earlier tablet preview with sample data. The current menu and counters depend on your role.*
+The header shows your role and duty status. Choose a counter to open its page, or use the bottom bar to return to Overview. Shift Chat marks security calls in rose, responses in blue and resolutions in green. Each state also has a text label.
 
-Drag the shield or app name to move the tablet. Resize it with the lower-right grip. When the menu collapses to icons, hover over an icon to see its label. Select a counter to open the corresponding page, or use the bottom bar to return to Overview.
+Drag the shield or app name to move the tablet. Resize it with the lower-right grip. When the menu collapses to icons, hover over an icon to see its label.
+
+### Mini tablet
+
+![Mini tablet showing an unread chat notification and an active security request](./EorzeanBouncer-Mini-Preview.png)
+
+Select **−** next to the close button. Drag the mini tablet to move it, then click it or type `/bouncer` to restore your previous page, size and position. Finish or cancel any active staff action before minimizing.
+
+The mini tablet shows local time, venue, duty status and notifications. Security calls take priority. Chat text and incident details stay hidden. Minimizing keeps your shift active and leaves unread messages unread.
+
+*Both previews are simulated with sample data. Available controls depend on your role.*
 
 ## Before your first shift
 
@@ -153,7 +163,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.10.1](./EorzeanBouncer-0.10.1.zip) | `967b07bef4635bc13739ec6ddfc15289dc5f72624432ac2bcdf9e5d4adb695f8` |
+| [Plugin 0.12.0](./EorzeanBouncer-0.12.0.zip) | `e16e5470e05b8e501f89d0ec08f53c9ccb408ce9e22e17a7ba315a57194163e1` |
 | [Optional self-hosted relay 0.10.0](./EorzeanBouncer-Relay-0.10.0.zip) | `50e10d768936caef5bd2d91b7b4f71a802566af33f3bcbd331b2de2cc8f34f9b` |
 
-[Previous 0.9.0 plugin](./EorzeanBouncer-0.9.0.zip). Back up your configuration and recovery key before rolling back.
+[Previous 0.10.1 plugin](./EorzeanBouncer-0.10.1.zip). Back up your configuration and recovery key before rolling back.
