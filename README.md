@@ -1,17 +1,27 @@
 <img src="./images/icon.png" width="92" height="92" align="right" alt="Nightwatch crescent shield">
 
 # Nightwatch
-**Plugin 0.16.0 beta · Relay 0.13.0 · Dalamud API 15**
+**Plugin 0.17.0 beta · Relay 0.14.0 · Dalamud API 15**
 
 Use `/nightwatch` or `/nw` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 **Already using Eorzean Bouncer?** Update it in `/xlplugins` using the same feed. Nightwatch keeps your venue profiles and settings. The original `/bouncer` command still works for macros. All three commands toggle the tablet or restore it when minimized. If another plugin already owns a command, Nightwatch skips that command.
 
+## Payroll
+
+Connect to Shift Team and open **Payroll** on the tablet. The Venue Owner can select **Job rates**, pick a job or type a custom duty, enter **Gil per hour** and click **Save rate**. Use the same duty name on the Venue Calendar.
+
+Owners and Upper Management can view each employee’s job, hourly rate, hours worked and daily total. Only the owner can change rates. Other staff see their own earnings on Overview.
+
+**Clock in** uses the current scheduled job, or the next job starting within 15 minutes if there is no active shift. One rate applies for the whole shift. At 100,000 gil per hour, two hours earn 200,000 gil. **Clock out** calculates the amount from actual time worked, rounded to whole gil. Each shift counts on the local date it ends.
+
+Check missing rates and unscheduled shifts manually. Closing the tablet does not clock you out. Pay records follow attendance retention. Nightwatch calculates the amount owed. Staff payments still happen manually in game.
+
 ## Remove a strike
 
 In **Patrons**, select the guest by name and home world, enter an optional note and click **Remove strike**. Each click immediately removes the most recent active strike for that guest at this venue. The button is disabled at zero. Security, Head of Security, Upper Management and Venue Owners can remove strikes from other people. Regular Staff can view the updated totals.
 
-The original warning and watch status stay intact. No tell is sent. **Warning history** shows who removed the strike, when and any note. Update all staff tablets to 0.16.0 so everyone sees the corrected totals.
+The original warning and watch status stay intact. No tell is sent. **Warning history** shows who removed the strike, when and any note. Update all staff tablets to 0.17.0 so everyone sees the corrected totals.
 
 ## Venue Calendar
 
@@ -39,7 +49,7 @@ The shield also appears in the tablet header and on the idle mini tablet. The ar
 
 ## Hosted Shift Team
 
-The hosted service is ready. Self-hosted teams should upgrade to [relay v0.13.0](./Nightwatch-Relay-0.13.0.zip) for strike removal and the updated calendar. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+The hosted service is ready. Self-hosted teams should upgrade to [relay v0.14.0](./Nightwatch-Relay-0.14.0.zip) for hourly payroll. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -112,9 +122,9 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 ## Hosting and privacy
 
-Hosted mode uses the Nightwatch service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist, schedules, event notes, attendance and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
+Hosted mode uses the Nightwatch service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist, schedules, event notes, attendance, job rates, pay records and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./Nightwatch-Relay-0.13.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./Nightwatch-Relay-0.14.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
@@ -123,8 +133,8 @@ Local history and existing self-hosted teams remain separate. Connecting creates
 | Regular Staff | View active watches and strike counts, call security and log your shift. |
 | Security | Work from Patrons and Watchlist. Warn guests, check and remove strikes, ask a guest to leave or submit a removal request. |
 | Head of Security | All Security tools plus team incident history, strike totals and an on-duty counter. |
-| Upper Management | Manage shifts and events, view attendance and use all floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
-| Venue Owner | All staff and management tools, including Call Security, strike totals, duty counts, role assignments, protected guests, templates and retention. |
+| Upper Management | Manage shifts and events, view attendance and payroll, and use all floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
+| Venue Owner | All staff and management tools, including hourly rate settings, Call Security, strike totals, duty counts, role assignments, protected guests, templates and retention. |
 
 The owner assigns live roles in **Staff → Staff role**. Existing assignments and invitations keep their permissions. Grant Upper Management explicitly to anyone who needs removal review. For offline use, select **Venue → Local workflow**. Offline role choices change the interface on that computer. The relay enforces live access.
 
@@ -201,7 +211,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.16.0](./Nightwatch-0.16.0.zip) | `e704ea440ef4e8ec2788af50945fadc652ed8d50661a394e8aead40a53f46ecd` |
-| [Optional self-hosted relay 0.13.0](./Nightwatch-Relay-0.13.0.zip) | `00c792ef0e8be1fc93d7a0e724411d40b55a1e4d0078dc80dfd1251aab0cd35c` |
+| [Plugin 0.17.0](./Nightwatch-0.17.0.zip) | `5fa8d4d2748e9f72043f8b5822d996e83ada097df1891373af80de760fac2701` |
+| [Optional self-hosted relay 0.14.0](./Nightwatch-Relay-0.14.0.zip) | `81da76009324af797ab8c51e1891df10e1741dc5264ff7a2280312bd146551ef` |
 
-[Previous 0.14.0 plugin](./Nightwatch-0.14.0.zip). Back up your configuration and recovery key before rolling back.
+[Previous 0.16.0 plugin](./Nightwatch-0.16.0.zip). Back up your configuration and recovery key before rolling back.
