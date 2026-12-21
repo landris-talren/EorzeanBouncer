@@ -49,7 +49,7 @@ The shield also appears in the tablet header and on the idle mini tablet. The ar
 
 ## Hosted Shift Team
 
-The hosted service is ready. Self-hosted teams should upgrade to [relay v0.14.0](./Nightwatch-Relay-0.14.0.zip) for hourly payroll. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+The hosted service is ready. Self-hosted teams should upgrade to [relay v0.14.0](./Nightwatch-Relay-0.14.0.zip) for hourly payroll. The plugin connects to the Nightwatch relay when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -122,7 +122,7 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 ## Hosting and privacy
 
-Hosted mode uses the Nightwatch service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist, schedules, event notes, attendance, job rates, pay records and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
+Creating or joining a hosted team shares character names, world IDs, the current estate, membership, presence, live rules, watchlist, schedules, event notes, attendance, job rates, pay records and live incident records with the Nightwatch relay. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
 Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./Nightwatch-Relay-0.14.0.zip) includes its own setup guide.
 
