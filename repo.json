@@ -3,8 +3,8 @@
     "Author": "Landris Talren",
     "Name": "Nightwatch",
     "InternalName": "EorzeanBouncer",
-    "AssemblyVersion": "0.13.1.0",
-    "Description": "Open Nightwatch with /nightwatch or /nw for venue security, watchlists and Shift Chat. Hosted teams share identity, estate, presence, messages, calls and live records with the service. A property bar blocks the account for 10 days.",
+    "AssemblyVersion": "0.14.0.0",
+    "Description": "Open /nightwatch or /nw for venue security, Shift Chat and the Venue Calendar. Hosted teams share staff identity, estate, presence, messages, schedules, attendance, calls and incident records with the service. A property bar blocks the account for 10 days.",
     "ApplicableVersion": "any",
     "Tags": [
       "housing",
@@ -19,14 +19,14 @@
     "LoadPriority": 0,
     "Punchline": "Venue security dashboard for authorized estate staff.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.13.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.13.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.13.1.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.14.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.14.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/Nightwatch-0.14.0.zip",
     "RepoUrl": "https://github.com/landris-talren/EorzeanBouncer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797800981,
-    "Changelog": "Nightwatch 0.13.1 adds a 1.35-second startup animation and the shield icon in the header and on the idle mini tablet. Click to skip. Active security calls and restoring the mini tablet bypass startup. Relay 0.10.0 remains compatible. Offline checks passed. In-game testing is pending.",
+    "LastUpdate": 1797869276,
+    "Changelog": "Nightwatch 0.14.0 adds a Venue Calendar for every staff role. Owners and Upper Management can schedule one-time or weekly shifts and events, and review private clock-ins and clock-outs under Shift Chat → Attendance. Time entries no longer appear in Recent Incidents. Self-hosted teams should upgrade to relay 0.11.0. Offline checks passed. In-game testing is pending.",
     "IconUrl": "https://raw.githubusercontent.com/landris-talren/EorzeanBouncer/main/images/icon.png"
   }
 ]

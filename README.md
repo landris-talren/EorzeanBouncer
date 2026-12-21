@@ -1,11 +1,25 @@
 <img src="./images/icon.png" width="92" height="92" align="right" alt="Nightwatch crescent shield">
 
 # Nightwatch
-**Plugin 0.13.1 beta · Relay 0.10.0 · Dalamud API 15**
+**Plugin 0.14.0 beta · Relay 0.11.0 · Dalamud API 15**
 
 Use `/nightwatch` or `/nw` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 **Already using Eorzean Bouncer?** Update it in `/xlplugins` using the same feed. Nightwatch keeps your venue profiles and settings. The original `/bouncer` command still works for macros. All three commands toggle the tablet or restore it when minimized. If another plugin already owns a command, Nightwatch skips that command.
+
+## Venue Calendar
+
+Connect to Shift Team in the venue’s main hall and open **Venue Calendar**. Everyone on the team can see the schedule in their local time. Select a date to see its shifts and events. Pink dots mark shifts and gold dates mark events. **My shifts** keeps your assignments and venue events visible.
+
+Venue Owners and Upper Management can select **Add shift**, choose an employee and set start and end times in 24-hour format. An earlier end time means the shift continues into the next day. The calendar prevents overlapping shifts for the same employee.
+
+For a big event, choose **Add event** and enter its name, hours and optional staff notes. Everyone on the team can read those notes. **Add staff shift** copies the event hours into a new assignment. If the event moves or gets cancelled, update the staff shifts separately.
+
+Shifts and events can be one-time or repeat weekly for 2 to 52 dates. Edit or cancel one occurrence or include later dates in the same series. Weekly times follow the scheduling manager’s local clock across daylight saving changes. The calendar holds up to 1,500 entries per venue and retains ended entries for 31 days.
+
+## Private attendance
+
+Only Venue Owners and Upper Management can open **Shift Chat → Attendance**. Search by employee name, view the last 24 hours or select **Show all retained dates**. The log follows the venue’s retention setting. Clock entries stay out of Recent Incidents, incident reports and team chat. Local profiles show only local entries.
 
 ## Tablet startup
 
@@ -17,7 +31,7 @@ The shield also appears in the tablet header and on the idle mini tablet. The ar
 
 ## Hosted Shift Team
 
-The hosted service is ready. Self-hosted teams can keep using [v0.10.0](./EorzeanBouncer-Relay-0.10.0.zip). The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+The hosted service is ready. Self-hosted teams should upgrade to [relay v0.11.0](./Nightwatch-Relay-0.11.0.zip) for the shared calendar and private attendance. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -83,16 +97,16 @@ The plugin saves the membership using Windows account protection when available.
 Entering the hall leaves you disconnected from the hosted team. If you’re visiting as a guest, you can leave the tablet closed.
 
 1. **Connect when you’re ready.** Open `/nightwatch` and select **Staff → Reconnect**. Joining for the first time also connects you. Your teammates can now see you as on duty.
-2. **Start your log.** Select **Overview → Start shift log** to record your start time. The **On duty** badge alone doesn’t mean a shift log has started. Look for **Shift started at** to confirm.
-3. **Finish before leaving.** Select **Overview → Go off duty** and wait for the tablet to show **Off duty**. This records an end time if you started a log and disconnects you from the team. Your presence can take about 18 seconds to clear on other tablets.
+2. **Clock in.** Select **Overview → Clock in** and look for **Clocked in at**. Connecting to the team or having a scheduled shift does not clock you in.
+3. **Clock out before leaving.** Select **Overview → Clock out** and wait for **Off duty**. This records the end time and disconnects you from the team. If you haven’t clocked in, **Go off duty** disconnects you. Presence may take about 18 seconds to clear.
 
 Closing the tablet keeps the live session running. Leaving the hall ends the connection and can leave a shift log without an end time.
 
 ## Hosting and privacy
 
-Hosted mode uses the Nightwatch service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
+Hosted mode uses the Nightwatch service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist, schedules, event notes, attendance and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./EorzeanBouncer-Relay-0.10.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./Nightwatch-Relay-0.11.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
@@ -101,7 +115,7 @@ Local history and existing self-hosted teams remain separate. Connecting creates
 | Regular Staff | View active watches and strike counts, call security and log your shift. |
 | Security | Work from Patrons and Watchlist. Warn guests, check strikes, ask a guest to leave or submit a removal request. |
 | Head of Security | All Security tools plus team incident history, strike totals and an on-duty counter. |
-| Upper Management | All floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
+| Upper Management | Manage shifts and events, view attendance and use all floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
 | Venue Owner | All staff and management tools, including Call Security, strike totals, duty counts, role assignments, protected guests, templates and retention. |
 
 The owner assigns live roles in **Staff → Staff role**. Existing assignments and invitations keep their permissions. Grant Upper Management explicitly to anyone who needs removal review. For offline use, select **Venue → Local workflow**. Offline role choices change the interface on that computer. The relay enforces live access.
@@ -179,7 +193,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.13.1](./Nightwatch-0.13.1.zip) | `0e194cebd3df36fff39c8d855fb19338d3151eb1a0c6dc3244884879773a4bfc` |
-| [Optional self-hosted relay 0.10.0](./EorzeanBouncer-Relay-0.10.0.zip) | `50e10d768936caef5bd2d91b7b4f71a802566af33f3bcbd331b2de2cc8f34f9b` |
+| [Plugin 0.14.0](./Nightwatch-0.14.0.zip) | `21ffa77ca3d5a7b985230cf1dc85d2dc8650b696237c2e25eb7363bcafb3c312` |
+| [Optional self-hosted relay 0.11.0](./Nightwatch-Relay-0.11.0.zip) | `534120431e696863952c47fd257407844c1dd43ca56fcc60193f51ed14cbae03` |
 
-[Previous 0.13.0 plugin](./Nightwatch-0.13.0.zip). Back up your configuration and recovery key before rolling back.
+[Previous 0.13.1 plugin](./Nightwatch-0.13.1.zip). Back up your configuration and recovery key before rolling back.
