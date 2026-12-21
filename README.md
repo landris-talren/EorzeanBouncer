@@ -1,17 +1,25 @@
 <img src="./images/icon.png" width="92" height="92" align="right" alt="Nightwatch crescent shield">
 
 # Nightwatch
-**Plugin 0.14.0 beta · Relay 0.11.0 · Dalamud API 15**
+**Plugin 0.16.0 beta · Relay 0.13.0 · Dalamud API 15**
 
 Use `/nightwatch` or `/nw` to manage a venue roster, warnings, watchlists, ejection requests and incident history inside an estate main hall.
 
 **Already using Eorzean Bouncer?** Update it in `/xlplugins` using the same feed. Nightwatch keeps your venue profiles and settings. The original `/bouncer` command still works for macros. All three commands toggle the tablet or restore it when minimized. If another plugin already owns a command, Nightwatch skips that command.
 
+## Remove a strike
+
+In **Patrons**, select the guest by name and home world, enter an optional note and click **Remove strike**. Each click immediately removes the most recent active strike for that guest at this venue. The button is disabled at zero. Security, Head of Security, Upper Management and Venue Owners can remove strikes from other people. Regular Staff can view the updated totals.
+
+The original warning and watch status stay intact. No tell is sent. **Warning history** shows who removed the strike, when and any note. Update all staff tablets to 0.16.0 so everyone sees the corrected totals.
+
 ## Venue Calendar
 
-Connect to Shift Team in the venue’s main hall and open **Venue Calendar**. Everyone on the team can see the schedule in their local time. Select a date to see its shifts and events. Pink dots mark shifts and gold dates mark events. **My shifts** keeps your assignments and venue events visible.
+Join each hosted team once in its main hall. After that, open **Venue Calendar** from anywhere on the same character. **All venues** combines your saved memberships on your tablet. Choose one venue to narrow the view. **My upcoming shifts** shows your next assignments with the venue name, job and local times. Viewing the calendar does not change your duty status. Self-hosted teams require a sign-in during the current game session.
 
-Venue Owners and Upper Management can select **Add shift**, choose an employee and set start and end times in 24-hour format. An earlier end time means the shift continues into the next day. The calendar prevents overlapping shifts for the same employee.
+Each venue sees only its own schedule. Everyone on the team can see the schedule in their local time. Select a date to see its shifts and events. Pink dots mark shifts and gold dates mark events. **My shifts** keeps your assignments and venue events visible.
+
+Venue Owners and Upper Management can select **Add shift**, choose an employee and set start and end times in 24-hour format. Under **Shift duty**, pick a role or select **Custom** to type a job title of up to 40 characters. Duties apply to the schedule only and leave staff permissions unchanged. An earlier end time means the shift continues into the next day. The calendar prevents overlapping shifts for the same employee.
 
 For a big event, choose **Add event** and enter its name, hours and optional staff notes. Everyone on the team can read those notes. **Add staff shift** copies the event hours into a new assignment. If the event moves or gets cancelled, update the staff shifts separately.
 
@@ -31,7 +39,7 @@ The shield also appears in the tablet header and on the idle mini tablet. The ar
 
 ## Hosted Shift Team
 
-The hosted service is ready. Self-hosted teams should upgrade to [relay v0.11.0](./Nightwatch-Relay-0.11.0.zip) for the shared calendar and private attendance. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
+The hosted service is ready. Self-hosted teams should upgrade to [relay v0.13.0](./Nightwatch-Relay-0.13.0.zip) for strike removal and the updated calendar. The plugin connects to the [hosted service](https://eorzean-bouncer-shift.kindheartedsong5.chatgpt.site) when you create, join or reconnect to a team. Local mode remains the default.
 
 ## Shift Chat
 
@@ -106,14 +114,14 @@ Closing the tablet keeps the live session running. Leaving the hall ends the con
 
 Hosted mode uses the Nightwatch service on ChatGPT Sites. Joining or creating shares character names, world IDs, the current estate, membership, presence, live rules, watchlist, schedules, event notes, attendance and live incident records with the service. Service operators can access stored information. Inform your team, avoid sensitive notes, and protect invites and backups. The client checks for changes about every four seconds. Recent activity indicates presence for about 18 seconds. Membership credentials are stored as digests by the service. New hosted teams default to 30-day incident retention, applied on access. Open reviews and active watches can remain longer. The owner can adjust retention.
 
-Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./Nightwatch-Relay-0.11.0.zip) includes its own setup guide.
+Local history and existing self-hosted teams remain separate. Connecting creates no automatic migration or replay. Existing private servers are supported under **Advanced options**. The [optional self-hosted relay](./Nightwatch-Relay-0.13.0.zip) includes its own setup guide.
 
 ## Choose the right screen
 
 | Role | Main tasks |
 | --- | --- |
 | Regular Staff | View active watches and strike counts, call security and log your shift. |
-| Security | Work from Patrons and Watchlist. Warn guests, check strikes, ask a guest to leave or submit a removal request. |
+| Security | Work from Patrons and Watchlist. Warn guests, check and remove strikes, ask a guest to leave or submit a removal request. |
 | Head of Security | All Security tools plus team incident history, strike totals and an on-duty counter. |
 | Upper Management | Manage shifts and events, view attendance and use all floor tools plus the Requests queue, approval, rejection, bar review and incident reports. |
 | Venue Owner | All staff and management tools, including Call Security, strike totals, duty counts, role assignments, protected guests, templates and retention. |
@@ -126,13 +134,13 @@ A reminder or final warning submitted to FFXIV adds one strike. For copied tells
 
 For a manual watch, select a guest in **Patrons** and click **Add to watchlist**. The reason is optional. A manual watch adds zero strikes. After a successful save, the button changes to **Clear watch**.
 
-Each warning puts the guest on watch. Their count appears in **Patrons** and **Watchlist**. Open **Warning history** to see the message, staff member and time. Clearing a watch keeps the count. Select **Include patrons with strikes whose watch was cleared** to find them later. The next warning starts a new watch. Strikes never trigger a removal or a ban.
+Each warning puts the guest on watch. Their count appears in **Patrons** and **Watchlist**. Open **Warning history** to see the message, staff member and time. Clearing a watch keeps the count. Select **Include warning history for cleared watches** to find them later. The next warning starts a new watch. Strikes never trigger a removal or a ban.
 
-The plugin counts retained warning records per venue, character name and home world, including older warnings. A later manual clear takes precedence. Expired warnings drop out of the count under the venue’s retention policy, except for a warning needed to preserve an active watch. Hosted venues start with 30 days of retention. Local profiles default to unlimited retention.
+The plugin counts retained warnings with active strikes per venue, character name and home world, including older warnings. A later manual clear takes precedence. Expired warnings drop out of the count under the venue’s retention policy, except for a warning needed to preserve an active watch. Hosted venues start with 30 days of retention. Local profiles default to unlimited retention.
 
 ## Request removal or ask a guest to leave
 
-For staff review, select a guest in **Patrons**, enter an **Incident reason** and click **Request removal**. If the reason is missing, the tablet focuses the input. Check beneath the buttons for confirmation or errors. During a background refresh the tablet waits, then checks the selected character again before sending. Live staff get a receipt when the relay accepts the request. Only Upper Management and the Venue Owner see the queue, decisions and outcomes. In local mode the request stays on this computer until you share a packet from **Settings**. Send packets only to trusted staff. Management packets can contain confidential reviews.
+For staff review, select a guest in **Patrons**, enter a reason in the **Note** field and click **Request removal**. If the reason is missing, the tablet focuses the input. Check beneath the buttons for confirmation or errors. During a background refresh the tablet waits, then checks the selected character again before sending. Live staff get a receipt when the relay accepts the request. Only Upper Management and the Venue Owner see the queue, decisions and outcomes. In local mode the request stays on this computer until you share a packet from **Settings**. Send packets only to trusted staff. Management packets can contain confidential reviews.
 
 For a private message, in **Patrons**, select the guest by name and home world, then click **Request to Leave**. The plugin submits one private tell, including when Preview only is enabled.
 
@@ -193,7 +201,7 @@ Third-party tools carry account risk. This project is unaffiliated with Square E
 
 | Download | SHA-256 |
 | --- | --- |
-| [Plugin 0.14.0](./Nightwatch-0.14.0.zip) | `21ffa77ca3d5a7b985230cf1dc85d2dc8650b696237c2e25eb7363bcafb3c312` |
-| [Optional self-hosted relay 0.11.0](./Nightwatch-Relay-0.11.0.zip) | `534120431e696863952c47fd257407844c1dd43ca56fcc60193f51ed14cbae03` |
+| [Plugin 0.16.0](./Nightwatch-0.16.0.zip) | `e704ea440ef4e8ec2788af50945fadc652ed8d50661a394e8aead40a53f46ecd` |
+| [Optional self-hosted relay 0.13.0](./Nightwatch-Relay-0.13.0.zip) | `00c792ef0e8be1fc93d7a0e724411d40b55a1e4d0078dc80dfd1251aab0cd35c` |
 
-[Previous 0.13.1 plugin](./Nightwatch-0.13.1.zip). Back up your configuration and recovery key before rolling back.
+[Previous 0.14.0 plugin](./Nightwatch-0.14.0.zip). Back up your configuration and recovery key before rolling back.
